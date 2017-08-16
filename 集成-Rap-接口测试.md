@@ -59,7 +59,7 @@ Docs.setResponseWrapper(new IResponseWrapper() {
 
 ### mock 数据支持
 
-默认会根据字段**类型信息**来生成相应的 mock 规则，一般是不太合适的，如果你想为每个字段制定好自己的规则，则可以通过 `@RapMock` 注解在相关 `View Class` 的字段上进行相设置来实现。
+默认会根据字段**类型信息**来生成相应的 mock 规则，一般是不太合适的，如果你想为每个字段制定好自己的规则，则可以通过 `@RapMock` 注解在相关 `View Class` 的字段上进行设置即可。
 
 对应规则如图：
 
