@@ -4,7 +4,18 @@
 
 由于发布到 rap 的配置会比较复杂，所以目前我们只支持代码配置模式，你可以直接在相关工程中加入依赖，也可以新建一个工程模块，不过会麻烦一些。
 
-目前没有正式发布到 maven 仓库，你可以下载[测试包](https://github.com/YeDaxia/JApiDocs/blob/master/io.github.yedaxia.apidocs-1.1-snapshot-all.jar)体验。
+**Maven**:
+```
+<dependency>
+  <groupId>io.github.yedaxia</groupId>
+  <artifactId>japidocs</artifactId>
+  <version>1.1</version>
+</dependency>
+```
+**Gradle**:
+```
+compile 'io.github.yedaxia:japidocs:1.1'
+```
 
 ### 登录相关 [rap](http://rapapi.org/) 账号，获取 cookie 信息：
 
