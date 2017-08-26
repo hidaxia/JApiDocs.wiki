@@ -19,6 +19,8 @@ compile 'io.github.yedaxia:japidocs:1.1'
 
 ### 接入我搭建的 RAP :+1: 推荐
 
+传送门：[点我](http://rap.yedaxia.me/)
+
 1. 注册 RAP 账号，创建一个Project。
 2. 获取 projectId, 可以在网址上看到：
 
