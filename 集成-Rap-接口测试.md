@@ -17,15 +17,33 @@
 compile 'io.github.yedaxia:japidocs:1.1'
 ```
 
-### 登录相关 [rap](http://rapapi.org/) 账号，获取 cookie 信息：
+### 接入我搭建的 RAP :+1: 推荐
 
-如果你没有相关账号，请先去[注册](http://rapapi.org/)一个，创建好相关的 Project。
+1. 注册 RAP 账号，创建一个Project。
+2. 获取 projectId, 可以在网址上看到：
 
-这是个非常曲线的方式，由于验证码的存在，所以暂时还不能直接用程序进行登录，必须要手动拿到 cookie，登录之后随便一个链接的请求头里面都带有，cookie 会过期，所以记得每次提交到 Rap 之前都要获取一次新的 cookie。
+![rap project id](http://ohb4y25jk.bkt.clouddn.com/yedaxia_rap_mock_project.png?imageView2/0/w/500)
+
+3. 配置相关代码，然后运行它：
+```java
+       Docs.DocsConfig config = new Docs.DocsConfig();
+       config.setProjectPath(projectPath);
+       config.setRapProjectId("1"); // your project Id
+       config.setRapHost("http://rap.yedaxia.me/"); //your rap host 
+       config.setRapAccount("***"); //your rap accout
+       config.setRapPassword("123456"); //your rap password
+``` 
+
+### 接入官方或者自己搭建的 RAP
+
+1. 注册登录相关 [rap](http://rapapi.org/) 账号，获取 cookie 信息：
+
+这是个非常曲线的方式，由于验证码的存在，所以暂时还不能直接用程序进行登录，必须要手动拿到 cookie，登录之后随便一个链接的请求头里面都带有，cookie 会过期，所以记得**每次**提交到 Rap 之前都要获取一次新的 cookie。
 
 ![rap cookie](http://ohb4y25jk.bkt.clouddn.com/yedaxia_chrome_rap_cookie.png?imageView2/0/w/800)
 
-### 接口上传代码配置
+2. 获取 projectId，不明白看上面。
+3. 配置相关代码，然后运行它：
 
 ```java
        Docs.DocsConfig config = new Docs.DocsConfig();
@@ -36,10 +54,6 @@ compile 'io.github.yedaxia:japidocs:1.1'
 ```
 
 如果你搭建了自己 rap 服务，rapHost 可以填自己的地址，如果没有，也可以用官方提供的。
-
-`projectId` 是你在 rap 创建的项目，它的 id 可以在网址上看到：
-
-![rap project id](http://ohb4y25jk.bkt.clouddn.com/yedaxia_rap_mock_project.png?imageView2/0/w/500)
 
 ### 自定义 Response 的数据结构
 
